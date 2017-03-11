@@ -1,3 +1,7 @@
+## Overview
+
+After observing other Object Relational Mappers (ORM) for NoSQL databases the general convention is to emulate the behaviour of systems designed for RDBMS, this is true of Hibernate OGM and Kundera. 
+
 ## Requirement
 
 * **R1:** Provide a generic means of mapping Data Access Objects (DAO) to a key/pair value NoSQL DB.
